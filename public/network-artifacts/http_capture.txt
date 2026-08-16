@@ -1,0 +1,28 @@
+Captured HTTP traffic — internal reporting API call
+Capture point: internal network tap, segment 10.50.12.0/24
+Protocol: HTTP (not HTTPS - internal segment only, per network design doc)
+
+--- REQUEST ---
+GET /internal/reports/monthly-summary HTTP/1.1
+Host: reporting-api.internal.novacart.local
+Authorization: Basic c3ZjX3JlcG9ydGluZzpaRUJSQXtiNHMxY180dXRoX2I0czNfNjRfZDNjMGQzfQ==
+User-Agent: NovaCart-InternalDashboard/2.3
+Accept: application/json
+
+--- RESPONSE ---
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 05 Aug 2026 14:02:11 GMT
+
+{
+  "report": "monthly-summary",
+  "generated_by": "svc_reporting",
+  "status": "ok",
+  "rows": 214
+}
+
+--- Analyst note ---
+Traffic captured in cleartext on an internal segment. The Authorization
+header uses HTTP Basic Auth, which is not encrypted - only base64-encoded.
+Decode the credential portion of the header to see exactly what an attacker
+positioned on this segment would obtain.

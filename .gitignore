@@ -1,0 +1,5 @@
+node_modules/
+.netlify/
+
+# NEVER commit the answer key - keep it local only
+ANSWER_KEY_PRIVATE.xlsx

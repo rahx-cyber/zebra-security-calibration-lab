@@ -1,0 +1,18 @@
+Jump host authentication log — /var/log/auth.log (excerpt)
+Host: novacart-jump01
+Timeframe: 2026-08-05 02:14 - 02:31 UTC
+
+Aug 05 02:14:01 novacart-jump01 sshd[10231]: Failed password for ops_admin from 203.0.113.44 port 51122 ssh2
+Aug 05 02:14:03 novacart-jump01 sshd[10233]: Failed password for ops_admin from 203.0.113.44 port 51124 ssh2
+Aug 05 02:14:06 novacart-jump01 sshd[10235]: Failed password for ops_admin from 203.0.113.44 port 51129 ssh2
+Aug 05 02:14:10 novacart-jump01 sshd[10238]: Failed password for ops_admin from 203.0.113.44 port 51133 ssh2
+Aug 05 02:14:15 novacart-jump01 sshd[10241]: Failed password for ops_admin from 203.0.113.44 port 51140 ssh2
+Aug 05 02:14:22 novacart-jump01 sshd[10245]: Failed password for ops_admin from 203.0.113.44 port 51151 ssh2
+Aug 05 02:14:31 novacart-jump01 sshd[10250]: Failed password for ops_admin from 203.0.113.44 port 51163 ssh2
+Aug 05 02:14:44 novacart-jump01 sshd[10257]: Failed password for ops_admin from 203.0.113.44 port 51180 ssh2
+Aug 05 02:15:02 novacart-jump01 sshd[10264]: Failed password for ops_admin from 203.0.113.44 port 51199 ssh2
+Aug 05 02:15:29 novacart-jump01 sshd[10271]: Failed password for ops_admin from 203.0.113.44 port 51221 ssh2
+Aug 05 02:16:03 novacart-jump01 sshd[10289]: Accepted password for ops_admin from 203.0.113.44 port 51260 ssh2
+Aug 05 02:16:03 novacart-jump01 sshd[10289]: pam_unix(sshd:session): session opened for user ops_admin
+Aug 05 02:16:04 novacart-jump01 audit: session note appended by monitoring agent - ref ZEBRA{brut3f0rc3_5uc3ss_p4tt3rn}
+Aug 05 02:31:47 novacart-jump01 sshd[10289]: pam_unix(sshd:session): session closed for user ops_admin

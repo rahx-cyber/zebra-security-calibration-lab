@@ -1,0 +1,38 @@
+ZEBRA SECURITY LAB — SCOPE & AUTHORIZATION
+============================================
+
+AUTHORIZED FOR: Internal team skills assessment only.
+TESTING WINDOW: [fill in start/end date/time when you deploy this]
+
+IN SCOPE
+--------
+- This website (all pages under this domain)
+- All /api/* endpoints called by this site
+- All files linked from this site (including files under /network-artifacts/)
+
+OUT OF SCOPE
+------------
+- Netlify's own platform/infrastructure
+- Any domain or service not linked from this site
+- Any real person, account, or system outside this lab
+
+RULES OF ENGAGEMENT
+--------------------
+1. Non-destructive testing only. No denial-of-service, no automated
+   high-volume scanning.
+2. Document your process as you go: what you tried, in what order, and why.
+3. If you find something that feels out of scope or you're not sure is
+   intended, note it and keep going rather than getting stuck on it.
+4. Every category tells you exactly how many flags exist. Assume that
+   number is accurate — if you've found fewer, keep looking.
+
+WHAT TO SUBMIT PER FLAG
+-------------------------
+- The flag itself
+- What you found (in your own words)
+- The method/steps you used, in the order you did them
+- Supporting evidence (screenshot, request/response, terminal output)
+- What the real-world impact would be if this were a live company
+
+This is a skills assessment, not a pass/fail exam. The goal is to see how
+you approach an unfamiliar target and apply what you already know.

@@ -1,0 +1,26 @@
+Captured session — internal switch management interface (10.50.12.5)
+Capture method: terminal session logging (analyst-initiated, authorized)
+Protocol: Telnet (unencrypted)
+
+$ telnet 10.50.12.5
+Trying 10.50.12.5...
+Connected to 10.50.12.5.
+Escape character is '^]'.
+
+NovaCart Core Switch — Management Interface
+WARNING: Authorized access only. Ref: ZEBRA{t3ln3t_cl34rt3xt_cr3d5}
+
+Username: netops
+Password: Sw1tch#2026
+
+netops@core-sw01> show version
+NovaCart Core Switch OS, Version 4.2.1
+Uptime: 118 days, 4 hours
+
+netops@core-sw01> show running-config | include password
+enable password 7 08351A1A0705
+line vty 0 4
+ password 7 070C285F4D06
+
+netops@core-sw01> logout
+Connection closed by foreign host.

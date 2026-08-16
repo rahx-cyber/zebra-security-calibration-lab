@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zebra Security Lab</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Zebra Security — Practical Assessment</h1>
+      <p class="subtitle">Authorized internal skills assessment. Do not share access or findings outside the team.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Scope &amp; Rules</h2>
+      <ul>
+        <li>In scope: everything hosted on this site (this domain) - pages, linked files, and the <code>/api/*</code> endpoints it calls.</li>
+        <li>Out of scope: Netlify's own infrastructure, any third-party service not part of this site, and anything not reachable from these pages.</li>
+        <li>Non-destructive testing only. Don't attempt denial-of-service or automated high-volume scanning against this site.</li>
+        <li>Document your process as you go - you'll be asked for it alongside each flag.</li>
+        <li>Each category below tells you exactly how many flags exist. Keep looking until you've found all of them or you're genuinely stuck.</li>
+      </ul>
+      <p class="scope-file-link">Full scope document: <a href="SCOPE.txt">SCOPE.txt</a></p>
+    </section>
+
+    <section class="categories">
+      <a class="category-card" href="web.html">
+        <span class="cat-num">01</span>
+        <h3>Web Security</h3>
+        <p class="flag-count">5 flags to find</p>
+        <p class="cat-desc">Investigate the web application below. Identify and demonstrate any security weaknesses within scope.</p>
+      </a>
+
+      <a class="category-card" href="network.html">
+        <span class="cat-num">02</span>
+        <h3>Network Security Simulation</h3>
+        <p class="flag-count">5 flags to find</p>
+        <p class="cat-desc">Analyze the provided network artifacts (scan output, logs, configuration files) for security weaknesses.</p>
+      </a>
+    </section>
+
+    <section class="card submit-card">
+      <h2>Submitting Findings</h2>
+      <p>For every flag you find, be ready to provide: the flag, what you found, the method/steps you used (in the order you did them), supporting evidence, and the potential impact.</p>
+      <p><strong>Submission form:</strong> <a href="#" id="submit-link">[link provided separately]</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Zebra Security Lab — internal use only.</p>
+  </footer>
+</body>
+</html>

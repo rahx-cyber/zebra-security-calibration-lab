@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Web Security — Zebra Security Lab</title>
+<link rel="stylesheet" href="style.css" />
+<script src="assets/config.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>01 — Web Security</h1>
+      <p class="subtitle">5 flags to find. <a href="index.html">&larr; Back to scope</a></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="card">
+      <h2>My Profile</h2>
+      <p>You're logged in as guest account <strong>#1042</strong>. View a profile by ID:</p>
+      <div class="control-row">
+        <input type="text" id="profile-id" value="1042" />
+        <button onclick="lookupProfile()">View Profile</button>
+      </div>
+      <pre id="profile-result" class="result-box"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Site Search</h2>
+      <p>Search the site (results are shown below):</p>
+      <div class="control-row">
+        <input type="text" id="search-box" placeholder="Search..." />
+        <button onclick="doSearch()">Search</button>
+      </div>
+      <div id="search-results" class="result-box"></div>
+      <div id="flag-area" class="flag-reveal"></div>
+    </section>
+
+    <section class="card">
+      <h2>Account Login</h2>
+      <div class="control-row-col">
+        <input type="text" id="login-user" placeholder="Username" />
+        <input type="text" id="login-pass" placeholder="Password" />
+        <button onclick="doLogin()">Log In</button>
+      </div>
+      <pre id="login-result" class="result-box"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Admin Panel Access</h2>
+      <p>Checks whether your current session can access the admin panel.</p>
+      <button onclick="checkAdmin()">Check Admin Access</button>
+      <pre id="admin-result" class="result-box"></pre>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
